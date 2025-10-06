@@ -1,0 +1,550 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>prideGarden</title>
+    <link
+    href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css"
+    rel="stylesheet"
+/>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="queries.css" />
+  </head>
+  <body>
+    <header>
+      <div class="content flex_space">
+        <div class="logo">
+          <a href="#" class="logo">Pride<span>Garden</span></a>
+          <span
+            ><ion-icon class="flower" name="flower-outline"></ion-icon
+          ></span>
+        </div>
+
+        <div class="navlinks">
+          <ul id="menulist">
+            <li><a href="#home">home</a></li>
+            <li><a href="#about">about</a></li>
+            <li><a href="#rooms">rooms</a></li>
+            <li><a href="#payment">payment</a></li>
+            <li><a href="#news">News</a></li>
+            <li><a href="#contact">contact</a></li>
+            <li>
+              <ion-icon class="fa fa-search" name="search-outline"></ion-icon>
+            </li>
+            <li><button class="primary-btn">BOOK NOW</button></li>
+          </ul>
+          <span
+            ><ion-icon
+              class="fa fa-bars"
+              onclick="menutoggle()"
+              name="menu-outline"
+            ></ion-icon
+          ></span>
+        </div>
+      </div>
+    </header>
+
+    <script>
+      var menulist = document.getElementById("menulist");
+      menulist.style.maxHeight = "0px";
+
+      function menutoggle() {
+        if (menulist.style.maxHeight == "0px") {
+          menulist.style.maxHeight = "100vh";
+        } else {
+          menulist.style.maxHeight = "0px";
+        }
+      }
+    </script>
+
+    <section class="home" id="home">
+      <div class="content">
+        <div class="carousel swipe">
+          <div class="slide">
+            <img class="carousel-img" src="img/header-3-img.jpg" />
+            <div class="text">
+              <h1>Spend Your Holiday</h1>
+              <p>
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsum
+                maiores necessitatibus nulla reprehenderit.
+              </p>
+              <div class="flex home-button">
+                <button class="primary-btn">READ MORE</button>
+                <button class="secondary-btn">CONTACT US</button>
+              </div>
+            </div>
+          </div>
+          <div class="slide two">
+            <img class="carousel-img" src="img/header-2.jpg" />
+            <div class="text">
+              <h1>Spend Your Holiday</h1>
+              <p>
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsum
+                maiores necessitatibus nulla reprehenderit.
+              </p>
+              <div class="flex home-button">
+                <button class="primary-btn">READ MORE</button>
+                <button class="secondary-btn">CONTACT US</button>
+              </div>
+            </div>
+          </div>
+          <div class="slide three">
+            <img class="carousel-img" src="img/header-1.jpg" />
+            <div class="text">
+              <h1>Spend Your Holiday</h1>
+              <p>
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsum
+                maiores necessitatibus nulla reprehenderit.
+              </p>
+              <div class="flex home-button">
+                <button class="primary-btn">READ MORE</button>
+                <button class="secondary-btn">CONTACT US</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="book" id="book">
+      <div class="container flex_space">
+        <div>
+          <h1><span>Book</span>Your Rooms</h1>
+        </div>
+        <div class="form">
+          <form class="grid">
+            <input type="date" placeholder="Arrival Date" />
+            <input type="date" placeholder="Departure Date" />
+            <input type="number" placeholder="Adults" />
+            <input type="number" placeholder="Children" />
+            <input type="submit" value="Payment"  />
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section class="about top" id="about">
+      <div class="container flex">
+        <div class="left">
+          <div class="heading">
+            <div>
+              <h1>WELCOME</h1>
+              <h2>Pride Garden Hotel</h2>
+              <p>
+                Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                Voluptatibus fuga corporis ea? Dolores provident accusantium
+                quod. Provident nihil placeat sapiente quae, eveniet ex, ipsam,
+                laudantium obcaecati deserunt reiciendis repudiandae quaerat.
+              </p>
+              <button class="primary-btn">About Us</button>
+            </div>
+            <div class="right">
+              <img src="img/about-us.jpg" alt="" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="counter top">
+      <div class="container grid">
+        <div class="box">
+          <h1>2500</h1>
+          <hr />
+          <span>Customer</span>
+        </div>
+        <div class="box">
+          <h1>1500</h1>
+          <hr />
+          <span>Happy Customer</span>
+        </div>
+        <div class="box">
+          <h1>150</h1>
+          <hr />
+          <span>Expert Technicians</span>
+        </div>
+        <div class="box">
+          <h1>3500</h1>
+          <hr />
+          <span>Desktop Realred</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="rooms" id="rooms">
+      <div class="container top">
+        <div class="heading-two">
+          <h1>EXPLORE</h1>
+          <h2>Our Rooms</h2>
+          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+        </div>
+        <div class="carousel">
+          <div class="slide-rooms">
+            <div class="content mtop">
+              <div class="items">
+                <div class="image">
+                  <img class="img" src="img/ rooms-5.jpg" alt="" />
+                </div>
+                <div class="text-two">
+                  <h2>Superior Rooms</h2>
+                  <div class="rate-flex">
+                   <i class="ri-shining-2-line"></i>
+                   <i class="ri-shining-2-line"></i>
+                   <i class="ri-shining-2-line"></i>
+                   <i class="ri-shining-2-line"></i>
+                   <i class="ri-shining-2-line"></i>
+                  </div>
+                  <p>
+                    Lorem, ipsum dolor sit amet consectetur adipisicing elit
+                    eaque.
+                  </p>
+                  <div class="button-flex">
+                    <button class="primary-btn btn">BOOK NOW</button>
+                    <h3>
+                      $250
+                      <span>
+                        <br />
+                        Per Night
+                      </span>
+                    </h3>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="slide-rooms">
+            <div class="content mtop">
+              <div class="items">
+                <div class="image">
+                  <img class="img-two" src="img/Luxury hotel room.jpg" alt="" />
+                </div>
+                <div class="text-two">
+                  <h2>Superior Rooms</h2>
+                  <div class="rate-flex">
+                   <i class="ri-shining-2-line"></i>
+                   <i class="ri-shining-2-line"></i>
+                   <i class="ri-shining-2-line"></i>
+                   <i class="ri-shining-2-line"></i>
+                   <i class="ri-shining-2-line"></i>
+                  </div>
+                  <p>
+                    Lorem, ipsum dolor sit amet consectetur adipisicing elit
+                    eaque.
+                  </p>
+                  <div class="button-flex">
+                    <button class="primary-btn btn">BOOK NOW</button>
+                    <h3>
+                      $250
+                      <span>
+                        <br />
+                        Per Night
+                      </span>
+                    </h3>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="slide-rooms">
+            <div class="content mtop">
+              <div class="items">
+                <div class="image">
+                  <img
+                    class="img-two"
+                    src="img/Modern Luxury Bedroom.jpg"
+                    alt=""
+                  />
+                </div>
+                <div class="text-two">
+                  <h2>Superior Rooms</h2>
+                  <div class="rate-flex">
+                    <i class="ri-shining-2-line"></i>
+                    <i class="ri-shining-2-line"></i>
+                    <i class="ri-shining-2-line"></i>
+                    <i class="ri-shining-2-line"></i>
+                    <i class="ri-shining-2-line"></i>
+                  </div>
+                  <p>
+                    Lorem, ipsum dolor sit amet consectetur adipisicing elit
+                    eaque.
+                  </p>
+                  <div class="button-flex">
+                    <button class="primary-btn btn">BOOK NOW</button>
+                    <h3>
+                      $250
+                      <span>
+                        <br />
+                        Per Night
+                      </span>
+                    </h3>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="gallery">
+      <div class="container top">
+        <div class="heading-three">
+          <h1>PHOTOS</h1>
+          <h2>Our Gallery</h2>
+          <p>
+            Lorem ipsum dolor sit amet consectetur, adipisicing elit. Eligendi
+            cum dicta veritatis alias facilis.
+          </p>
+        </div>
+
+        <div class="carousel swipe">
+          <div class="slide-rooms">
+            <div class="content mtop">
+            <div class="items">
+              <div class="img-photos">
+            <img class="img-photo" src="img/gallery.jpg" />
+            </div>
+            </div>
+            </div>
+          </div> 
+           <div class="slide-rooms">
+            <div class="content mtop">
+              <div class="items">
+                <div class="img-photos">
+                  <img class="img-photo" src="img/ 11.jpg" />
+                </div>
+              </div>
+            </div> 
+        </div>
+          <div class="slide-rooms">
+            <div class="content mtop">
+              <div class="items">
+                <div class="img-photos">
+                  <img class="img-photo photo" src="img/about-us.jpg" />
+                </div>
+              </div>
+            </div> 
+        </div>
+      </div>
+       </div> 
+      </div>
+    </section>
+
+    <section class="services">
+     <div class="container top">
+      <div class="heading-three">
+        <h1>SERVICES</h1>
+        <h2>Our Services</h2>
+        <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Nisi, earum.</p>
+      </div>
+
+      <div class="content flex_space">
+        <div class="left grid2"> 
+          <div class="grid-container">
+          <div class="box"> 
+            <div class="text-services">        
+           <i class="ri-goblet-2-line"></i>
+            <h3>Delicious Food</h3>
+            </div>
+            </div>
+            <div class="box">
+              <div class="text-services"> 
+           <i class="ri-heart-fill"></i>
+            <h3>Fitness</h3>
+            </div>
+            </div>
+             <div class="box">
+              <div class="text-services">
+           <i class="ri-restaurant-fill"></i>
+            <h3>Inhouse Restaurant</h3>
+            </div>
+            </div>
+            <div class="box">
+              <div class="text-services">        
+          <i class="ri-rest-time-line"></i>
+            <h3>Beauty Spa</h3>
+            </div>
+            </div>
+            </div>
+           <div class="right-services">
+            <img src="img/services.jpg" alt="">
+          </div>
+        </div>
+      </div>
+     </div>
+    </section>
+
+    <section class="customer top">
+     <div class="container">
+      <div class="carousel lodgers">
+        <div class="slide-rooms">
+      <div class="items-customer">
+        <i class="ri-double-quotes-r"></i>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Sapiente corrupti eius maxime libero odio quae velit voluptatum voluptatem delectus dolorum, modi deserunt impedit, quia repudiandae aliquam nisi ipsa cumque.</p>
+        <h3>Julia Robertson</h3>
+        <label>Julia Robertson</label>
+        </div>
+        </div>
+        <div class="slide-rooms">
+         <div class="items-customer">
+       <i class="ri-double-quotes-r"></i>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Sapiente corrupti eius maxime libero odio quae velit voluptatum voluptatem delectus dolorum, modi deserunt impedit, quia repudiandae aliquam nisi ipsa cumque.</p>
+        <h3>Julia Robertson</h3>
+        <label>Julia Robertson</label>
+        </div>
+        </div>
+        <div class="slide-rooms">
+         <div class="items-customer">
+       <i class="ri-double-quotes-r"></i>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Sapiente corrupti eius maxime libero odio quae velit voluptatum voluptatem delectus dolorum, modi deserunt impedit, quia repudiandae aliquam nisi ipsa cumque.</p>
+        <h3>Julia Robertson</h3>
+        <label>Julia Robertson</label>
+        </div>
+        </div>
+      </div>
+      </div>
+     </div>
+    </section>
+
+    <section class="news letter NEWS" id="news">
+     <div class="container">
+      <div class="heading-three">
+        <h1>NEWS</h1>
+        <h2>Our News</h2>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Sapiente corrupti eius maxime delectus dolorum, modi deserunt impedit.</p>
+        </div>
+        <div class="content flex">
+          <div class="left-news grid2">
+           <div class="items-news">
+            <div>
+            <div class="image-news">
+              <img class="new" src="img/ -5.jpg" alt="">
+            </div>
+            <div class="text-news">
+              <h2>Finibus bonorum malorum</h2>
+              <div class="admin flex">
+                <i class="ri-user-fill"></i>
+                  <label>Admin</label>
+               <i class="ri-heart-3-fill"></i>
+                <label>500</label>
+                <i class="ri-chat-3-fill"></i>
+              </div>
+              <p>Lorem ipsum dolor sit amet, consectetur accusantium voluptatum itaque veniam.
+              </p>
+            </div>
+            </div>
+             <div class="items-news">
+              <div>
+            <div class="image-news">
+              <img class="new" src="img/Restaurant 🇳🇬.jpg" alt="">
+            </div>
+            <div class="text-news">
+              <h2>Finibus bonorum malorum</h2>
+              <div class="admin flex-news">
+               <i class="ri-user-fill"></i>
+                  <label>Admin</label>
+                <i class="ri-heart-3-fill"></i>
+                <label>500</label>
+               <i class="ri-chat-3-fill"></i>
+              </div>
+              <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit.itaque veniam.
+              </p>
+            </div>
+            </div>
+           </div>
+          </div>
+        </div>
+      
+        <div class="right">
+          <div class="box-blog flex-blog">
+            <div class="imgs">
+              <img class="img-blog" src="img/ blog-14.jpg" alt="">
+            </div>
+            <div class="stext">
+              <h2>Etia Vel Nequ </h2>
+              <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quas, ad.</p>
+            </div>
+          </div>
+          <div class="box-blog flex-blog">
+            <div class="imgs">
+              <img class="img-blog" src="img/blog-13.jpg" alt="">
+            </div>
+            <div class="stext">
+              <h2>Etia Vel Nequ </h2>
+              <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quas, ad.</p>
+            </div>
+          </div>
+          <div class="box-blog flex-blog">
+            <div class="imgs">
+              <img class="img-blog" src="img/@diyya_x on instagram.jpg" alt="">
+            </div>
+            <div class="stext">
+              <h2>Etia Vel Nequ </h2>
+              <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quas, ad.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+     </div>
+    </section>
+
+    <section class="newsletter mtop">
+      <div class="container_news flex__space">
+      <h1>Subscribe to our Newsletter</h1>
+      <input type="text" placeholder="Your Email">
+      <input type="text" value="Subscribe">
+      </div>
+    </section>
+
+    <footer id="contact">
+      <div class="container grid">
+        <div class="box-footer">
+          <a href="#" class="logo-footer">Pride<span class="garden">Garden</span></a>
+          <span
+            ><ion-icon class="flower-footer" name="flower-outline"></ion-icon
+          ></span>
+          <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Molestias, earum? <br> Veritatis architecto facilis distinctio eius praesentium eveniet ea sed quia <br> totam animi aspernatur possimus mollitia, minima fuga quisquam omnis <br> provident.</p>
+
+          <div class="icon">
+            <i class="ri-facebook-circle-fill"></i>
+            <i class="ri-instagram-fill"></i>
+            <i class="ri-twitter-fill"></i>
+            <i class="ri-linkedin-box-line"></i>
+          </div>
+        </div>
+        <div class="box-links">
+          <h2>Links</h2>
+          <ul>
+            <l1>Company History</l1>
+            <l1>About Us</l1>
+            <l1>Contact Us</l1>
+            <l1>Services</l1>
+            <l1>Privacy Policy</l1>
+          </ul>
+        </div>
+
+        <div class="box-contacts">
+          <h2>Contact Us</h2>
+          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Esse!</p>
+          <label><i class="ri-map-pin-fill"></i>1201 park street, Avenue, Dhanmondy, Dhaka</label> 
+          <label> <i class="ri-phone-fill"></i>[88] 657 524 332</label> 
+          <label><i class="ri-mail-fill"></i>info@dentar.com</label> 
+        </div>
+      </div>
+    </footer>
+
+    <div class="legal">
+      <p class="container-legal">Copyright (c) 2025 Copyright Holder All Rights Reserved</p>
+    </div>
+    <script
+      type="module"
+      src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"
+    ></script>
+    <script
+      nomodule
+      src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"
+    ></script>
+  </body>
+</html>
